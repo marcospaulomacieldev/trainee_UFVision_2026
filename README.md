@@ -108,7 +108,7 @@ ros2 run ufvision_controller offboard_control --ros-args -p alvos:="['Cruz','Cir
 
 | Parâmetro | Default | Descrição |
 |---|---|---|
-| `alvos` | `['Circulo','Quadrado','Hexagono']` | As 3 figuras-alvo, na ordem de pouso — **este é o parâmetro que a comissão deve sobrescrever na avaliação** |
+| `alvos` | `['Circulo','Quadrado','Hexagono']` | As 3 figuras-alvo, na ordem de pouso |
 | `deadband_px` | `15` | Tolerância (em pixels) para considerar o alvo centralizado antes de descer |
 | `altitude_busca` | `2.5` | Altitude (m) de varredura/busca |
 | `altitude_pouso_final` | `0.6` | Altitude (m) na qual o `AUTO.LAND` é acionado |
